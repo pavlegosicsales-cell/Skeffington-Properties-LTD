@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Skeffington Properties, Rhyl | Enquiry Form</title>
+<meta name="description" content="Get in touch with Skeffington Properties in Rhyl. Answer four quick questions and we will come back to you, or call 01745 342 238 between 09:30 and 14:30.">
+<link rel="canonical" href="https://www.skeffingtonproperties.co.uk/contact.html">
+<link rel="icon" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="nav-scrim" hidden-focus></div>
+
+<header class="site-header site-header--solid">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Skeffington Properties roundel logo, a row of rooflines inside a circle" width="256" height="256">
+      <span class="brand__name">Skeffington
+        <span class="brand__tag">Development, management &amp; lettings</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="nav" id="primary-nav" aria-label="Primary">
+  <button class="nav__close" type="button" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Building services</a></li>
+    <li><a href="landlords.html">For landlords</a></li>
+    <li><a href="index.html#commercial">Offices to let</a></li>
+    <li><a href="contact.html" aria-current="page">Contact</a></li>
+    <li class="nav__cta"><a class="btn" href="contact.html">Start an enquiry</a></li>
+  </ul>
+  <div class="nav__foot">
+    <p><a href="tel:+441745342238">01745 342 238</a></p>
+    <p><a href="mailto:enquiries@skeffingtonproperties.co.uk">enquiries@skeffingtonproperties.co.uk</a></p>
+    <p style="margin-top:12px;">Mon to Fri, 09:30 to 14:30<br>Westcliffe Buildings, Wellington Road, Rhyl, LL18 1LG</p>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="section page-top">
+    <div class="wrap">
+      <div class="section__head measure">
+        <p class="eyebrow" data-split data-reveal="near">Contact us</p>
+        <h1 data-split data-reveal="lift">Tell us what you need</h1>
+        <p class="lede" data-reveal="near">Four short questions and we will have enough to come back to you properly. If you would rather talk it through, the phone is answered between 09:30 and 14:30, Monday to Friday.</p>
+      </div>
+
+      <div class="contact-grid">
+      <div>
+      <!-- Wizard form. Posts to the Apps Script endpoint set in main.js -->
+      <form class="wizard" id="enquiry-form" novalidate data-reveal>
+
+        <div class="wizard__progress">
+          <div class="wizard__dots" aria-hidden="true">
+            <span class="wizard__dot is-done"></span>
+            <span class="wizard__dot"></span>
+            <span class="wizard__dot"></span>
+            <span class="wizard__dot"></span>
+          </div>
+          <p class="wizard__count" id="step-count" role="status">Step 1 of 4</p>
+        </div>
+
+        <fieldset class="step is-active" data-step="1">
+          <legend>What can we help with?</legend>
+          <p class="step__hint">Pick the closest option. We will sort out the detail later.</p>
+          <div class="choices" data-name="enquiry_type">
+            <button class="choice" type="button" value="Building work on my own home">Building work on my own home<small>Extension, renovation, kitchen, bathroom, electrics or driveway</small></button>
+            <button class="choice" type="button" value="Property management or letting">Property management or letting<small>I am a landlord and I want my property managed</small></button>
+            <button class="choice" type="button" value="Property sourcing or investment">Property sourcing or investment<small>I want help finding buy to let property</small></button>
+            <button class="choice" type="button" value="Renting a home from you">Renting a home from you<small>I am looking for somewhere to live</small></button>
+            <button class="choice" type="button" value="Westcliffe office or warehouse space">Office or warehouse space<small>Enquiring about the Westcliffe suite in Rhyl</small></button>
+            <button class="choice" type="button" value="Something else">Something else</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="step" data-step="2">
+          <legend>Where is the property?</legend>
+          <p class="step__hint">A town or postcode is plenty at this stage.</p>
+          <div class="field">
+            <label for="location">Town, area or postcode</label>
+            <input type="text" id="location" name="location" autocomplete="address-level2" placeholder="Rhyl, Colwyn Bay, LL18 ...">
+            <p class="field__note">We work across Denbighshire, Conwy and the wider North Wales coast.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="step" data-step="3">
+          <legend>When are you looking to get started?</legend>
+          <p class="step__hint">This tells us how quickly to come back to you.</p>
+          <div class="choices" data-name="timing">
+            <button class="choice" type="button" value="Urgently">Urgently<small>It needs sorting now</small></button>
+            <button class="choice" type="button" value="Within a month">Within a month</button>
+            <button class="choice" type="button" value="In the next few months">In the next few months</button>
+            <button class="choice" type="button" value="Just planning ahead">Just planning ahead<small>Gathering information for now</small></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="step" data-step="4">
+          <legend>Your details</legend>
+          <p class="step__hint">We will only use these to reply to your enquiry.</p>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="message">Anything else we should know (optional)</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+          </div>
+          <p class="field__note">By sending this you agree to us holding your details so we can reply. See our <a href="privacy.html">privacy policy</a>.</p>
+        </fieldset>
+
+        <p class="form-error" id="form-error" hidden></p>
+
+        <div class="wizard__nav">
+          <button class="btn-back" type="button" id="back-btn" hidden>Back</button>
+          <button class="btn" type="button" id="next-btn">Continue</button>
+          <button class="btn" type="submit" id="submit-btn" hidden>Send enquiry</button>
+        </div>
+      </form>
+
+      <div class="form-done" id="form-done" hidden>
+        <h2>Thanks, that is with us</h2>
+        <p>We have your enquiry and we will be in touch. If it is urgent, call us on <a href="tel:+441745342238">01745 342 238</a> and we will pick it up straight away.</p>
+      </div>
+      </div>
+
+      <aside class="contact-grid__aside" data-reveal="lift">
+        <div class="aside-card">
+          <h2>Rather just call?</h2>
+          <p>The phone is answered by the people who do the work, not a call centre. If it is urgent, that is the fastest route.</p>
+          <div class="details">
+            <div>
+              <h3>Phone</h3>
+              <p><a href="tel:+441745342238">01745 342 238</a></p>
+            </div>
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:enquiries@skeffingtonproperties.co.uk">enquiries@skeffingtonproperties.co.uk</a></p>
+            </div>
+            <div>
+              <h3>Office</h3>
+              <address>Westcliffe Buildings<br>Wellington Road<br>Rhyl, Denbighshire<br>LL18 1LG</address>
+            </div>
+            <div>
+              <h3>Opening hours</h3>
+              <p>Monday to Friday, 09:30 to 14:30<br>Open to the public</p>
+            </div>
+          </div>
+          <img src="images/branded-van-outside-office.jpg" alt="Skeffington Properties van parked outside the office in Rhyl" width="1124" height="1124" loading="lazy">
+        </div>
+      </aside>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap split split--wide-text">
+      <div>
+        <p class="eyebrow" data-split data-reveal="near">Other ways to reach us</p>
+        <h2 data-split data-reveal="lift">Come and see us in Rhyl</h2>
+        <p data-reveal="near">The office is on Wellington Road and is open to the public between 09:30 and 14:30, Monday to Friday. You are welcome to call in.</p>
+        <div class="details" data-reveal style="margin-top:34px;">
+          <div>
+            <h3>Phone</h3>
+            <p><a href="tel:+441745342238">01745 342 238</a></p>
+          </div>
+          <div>
+            <h3>Email</h3>
+            <p><a href="mailto:enquiries@skeffingtonproperties.co.uk">enquiries@skeffingtonproperties.co.uk</a></p>
+          </div>
+          <div>
+            <h3>Address</h3>
+            <address>
+              Westcliffe Buildings<br>
+              Wellington Road<br>
+              Rhyl, Denbighshire<br>
+              LL18 1LG
+            </address>
+          </div>
+          <div>
+            <h3>Opening hours</h3>
+            <p>Monday to Friday<br>09:30 to 14:30</p>
+          </div>
+        </div>
+      </div>
+      <div class="split__media" data-reveal="lift">
+        <img src="images/premises-exterior-rhyl.jpg" alt="The Skeffington Properties office on Wellington Road in Rhyl, with signage above the shopfront" width="960" height="640" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="blur-band" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<footer class="site-footer" style="background-image:url('images/branded-van-outside-office.jpg');">
+  <div class="footer-grid" style="padding-top:90px;">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="Skeffington Properties roundel logo" width="256" height="256" loading="lazy">
+      <p>Property development, management and lettings across Rhyl, Colwyn Bay and North Wales.</p>
+    </div>
+    <div>
+      <h3>Visit or write to us</h3>
+      <address>
+        Westcliffe Buildings<br>
+        Wellington Road<br>
+        Rhyl, Denbighshire<br>
+        LL18 1LG
+      </address>
+    </div>
+    <div>
+      <h3>Get in touch</h3>
+      <ul>
+        <li><a href="tel:+441745342238">01745 342 238</a></li>
+        <li><a href="mailto:enquiries@skeffingtonproperties.co.uk">enquiries@skeffingtonproperties.co.uk</a></li>
+        <li>Mon to Fri, 09:30 to 14:30</li>
+        <li><a href="https://www.facebook.com/SkeffingtonPropertiesLtd/" rel="noopener">Facebook</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-legal">
+    <p>Skeffington Properties Ltd, company number 10430768. Registered office: 7 to 9 Macon Court, Crewe, CW1 6EA.</p>
+    <p>&copy; 2026 Skeffington Properties Ltd</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
